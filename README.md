@@ -6,6 +6,16 @@ I build web applications with C# and ASP.NET Core. My background in IT infrastru
 
 [LinkedIn](https://www.linkedin.com/in/hamzeh-asadi/) · [BidarGeneration](https://www.bidargeneration.ir/)
 
+## Why CyrusAsha?
+
+CyrusAsha brings together the legacy of Cyrus and *Asha*, an ancient Iranian concept of cosmic order and truth. The name reflects how I build software: with clean architecture, clear structure, and reliable behavior.
+
+<div dir="rtl" lang="fa">
+
+سایروس‌اَشا (CyrusAsha) پیوندی است میان میراث کوروش و «اَشا»، مفهوم نظم کیهانی و راستی در اندیشهٔ ایران باستان. این نام نگاه من به ساخت نرم‌افزار را بیان می‌کند: معماری تمیز، ساختار دقیق و رفتار قابل‌اعتماد.
+
+</div>
+
 ## Selected work
 
 | Project | What I built |
@@ -15,6 +25,7 @@ I build web applications with C# and ASP.NET Core. My background in IT infrastru
 | [CyrusAsha_OllamaProxy](https://github.com/hamzeh-asadi/CyrusAsha_OllamaProxy) | A local Ollama- and OpenAI-compatible proxy that connects developer tools to model endpoints. |
 | [CyrusAsha_SetupGlobalAgents](https://github.com/hamzeh-asadi/CyrusAsha_SetupGlobalAgents) | PowerShell tooling for centralizing skills, rules, and configuration across coding agents on Windows. |
 | [CyrusAsha_PaperclipAndHerdr](https://github.com/hamzeh-asadi/CyrusAsha_PaperclipAndHerdr) | A unified dashboard and setup guide for using Paperclip and Herdr together. |
+| [CyrusAsha_GuiForOpenDataLoaderPDF](https://github.com/hamzeh-asadi/CyrusAsha_GuiForOpenDataLoaderPDF) | A bilingual Windows interface for running and reviewing local PDF conversions with OpenDataLoader PDF. |
 
 ## Tools I work with
 
