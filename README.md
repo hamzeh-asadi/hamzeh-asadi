@@ -6,6 +6,8 @@ I build web applications with C# and ASP.NET Core. My background in IT infrastru
 
 [LinkedIn](https://www.linkedin.com/in/hamzeh-asadi/) · [BidarGeneration](https://www.bidargeneration.ir/)
 
+**Product and project brochures:** [English](https://hamzeh-asadi.github.io/CyrusAsha-Docs/) · [فارسی](https://hamzeh-asadi.github.io/CyrusAsha-Docs/fa/)
+
 ## Why CyrusAsha?
 
 CyrusAsha brings together the legacy of Cyrus and *Asha*, an ancient Iranian concept of cosmic order and truth. The name reflects how I build software: with clean architecture, clear structure, and reliable behavior.
@@ -20,7 +22,7 @@ CyrusAsha brings together the legacy of Cyrus and *Asha*, an ancient Iranian con
 
 | Project | What I built |
 | --- | --- |
-| [BidarGeneration](https://www.bidargeneration.ir/) | An educational and e-commerce platform for a child psychology and creativity institute, built with ASP.NET Core MVC, EF Core, and SQL Server. |
+| [BidarGeneration · project brochure](https://hamzeh-asadi.github.io/CyrusAsha-Docs/bidar-generation.html) | An educational and e-commerce platform for a child psychology and creativity institute, built with ASP.NET Core MVC, EF Core, and SQL Server. |
 | [CyrusAsha_UniversalRTL](https://github.com/hamzeh-asadi/CyrusAsha_UniversalRTL) | Adds right-to-left support to AI chat interfaces while keeping code left-to-right. |
 | [CyrusAsha_OllamaProxy](https://github.com/hamzeh-asadi/CyrusAsha_OllamaProxy) | A local Ollama- and OpenAI-compatible proxy that connects developer tools to model endpoints. |
 | [CyrusAsha_SetupGlobalAgents](https://github.com/hamzeh-asadi/CyrusAsha_SetupGlobalAgents) | PowerShell tooling for centralizing skills, rules, and configuration across coding agents on Windows. |
